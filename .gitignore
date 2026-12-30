@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Created by Django and Vercel
+staticfiles/
+.vercel/
+
+# Node
+node_modules/
+dist/
+
+# Uploaded evidence must never reach GitHub
+media/
+private_storage/
+
+.DS_Store
